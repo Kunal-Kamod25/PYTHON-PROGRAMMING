@@ -1,4 +1,4 @@
-n = int(input("Enter an Integer: "))
+n = int(input("Enter an integer: "))
 
 i = 1
 while i <= n:
