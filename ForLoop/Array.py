@@ -3,12 +3,12 @@ def main():
 
     A = []  # in Python, lists grow dynamically
 
-    print(f"Enter {n} elements:")
+    print(f"Enter {n} Elements:")
     for i in range(n):
         val = int(input())
         A.append(val)
 
-    print("You entered:", end=" ")
+    print("You Entered:", end=" ")
     for i in range(n):
         print(A[i], end=" ")
 
