@@ -15,4 +15,4 @@ while f1 < n:
     f1 = f2
     f2 = f3
 
-print("\nsum is", sum_val)
+print("\nSum is", sum_val)
